@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="720" height="300" fill="#f4f6f8"/>
+  <!-- browser -->
+  <rect x="40" y="20" width="440" height="260" rx="8" fill="#fff" stroke="#c8ccd0"/>
+  <rect x="40" y="20" width="440" height="36" rx="8" fill="#eef1f4"/>
+  <circle cx="60" cy="38" r="5" fill="#ccc"/><circle cx="76" cy="38" r="5" fill="#ccc"/><circle cx="92" cy="38" r="5" fill="#ccc"/>
+  <rect x="110" y="28" width="350" height="20" rx="10" fill="#fff" stroke="#ddd"/>
+  <text x="122" y="43" font-size="11" fill="#777">console.anthropic.com/...</text>
+
+  <text x="260" y="104" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Claude Code 연결</text>
+  <text x="260" y="134" font-size="12" text-anchor="middle" fill="#666">Claude Code가 이 계정에 연결하려고 합니다</text>
+  <rect x="170" y="176" width="180" height="42" rx="8" fill="#191919" stroke="#e53935" stroke-width="3"/>
+  <text x="260" y="203" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">Authorize</text>
+
+  <text x="500" y="110" font-size="16" fill="#e53935" font-weight="bold">브라우저가 열리면</text>
+  <text x="500" y="136" font-size="16" fill="#e53935" font-weight="bold">초대 메일로 만든 계정으로</text>
+  <text x="500" y="162" font-size="16" fill="#e53935" font-weight="bold">로그인하고</text>
+  <text x="500" y="188" font-size="16" fill="#e53935" font-weight="bold">"Authorize"(허용) 클릭</text>
+  <text x="500" y="226" font-size="12" fill="#777">(실제 화면 글자는 조금 다를 수 있어요)</text>
+</svg>

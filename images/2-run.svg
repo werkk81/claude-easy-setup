@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="720" height="260" fill="#f4f6f8"/>
+  <!-- explorer window -->
+  <rect x="40" y="24" width="420" height="212" rx="8" fill="#fff" stroke="#c8ccd0"/>
+  <rect x="40" y="24" width="420" height="36" rx="8" fill="#eef1f4"/>
+  <text x="60" y="48" font-size="13" fill="#333">claude-easy-setup-main</text>
+
+  <g font-size="14" fill="#222">
+    <rect x="62" y="80" width="18" height="14" rx="2" fill="#f2c94c"/>
+    <text x="92" y="93">images</text>
+    <rect x="62" y="112" width="18" height="14" rx="2" fill="#f2c94c"/>
+    <text x="92" y="125">setup</text>
+    <rect x="64" y="142" width="14" height="18" rx="2" fill="#fff" stroke="#999"/>
+    <text x="92" y="157">README</text>
+    <rect x="56" y="174" width="388" height="36" rx="5" fill="#e3f0ff" stroke="#e53935" stroke-width="3"/>
+    <rect x="64" y="182" width="16" height="20" rx="2" fill="#555"/>
+    <text x="92" y="198" font-weight="bold">설치하기</text>
+    <text x="300" y="198" font-size="12" fill="#777">Windows 배치 파일</text>
+  </g>
+
+  <text x="490" y="170" font-size="17" fill="#e53935" font-weight="bold">"설치하기"를</text>
+  <text x="490" y="196" font-size="17" fill="#e53935" font-weight="bold">마우스 왼쪽으로</text>
+  <text x="490" y="222" font-size="17" fill="#e53935" font-weight="bold">두 번 빠르게 클릭!</text>
+  <path d="M482 190 L452 192" stroke="#e53935" stroke-width="3"/>
+</svg>

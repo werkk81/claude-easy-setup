@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="720" height="300" fill="#f4f6f8"/>
+
+  <!-- panel 1 -->
+  <g transform="translate(24,20)">
+    <rect width="320" height="220" fill="#1f5aa6"/>
+    <text x="20" y="40" font-size="19" fill="#fff" font-weight="bold">Windows의 PC 보호</text>
+    <text x="20" y="74" font-size="12" fill="#dce8f7">인식할 수 없는 앱의 시작을</text>
+    <text x="20" y="92" font-size="12" fill="#dce8f7">차단했습니다. ...</text>
+    <rect x="14" y="106" width="76" height="28" fill="none" stroke="#ffeb3b" stroke-width="3"/>
+    <text x="20" y="125" font-size="14" fill="#fff" text-decoration="underline">추가 정보</text>
+    <rect x="200" y="172" width="104" height="32" fill="#fff"/>
+    <text x="252" y="193" font-size="13" text-anchor="middle" fill="#222">실행 안 함</text>
+  </g>
+  <text x="24" y="268" font-size="15" fill="#e53935" font-weight="bold">① 파란 창이 뜨면 "추가 정보" 글자를 클릭</text>
+
+  <path d="M352 130 L386 130" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#555"/></marker></defs>
+
+  <!-- panel 2 -->
+  <g transform="translate(396,20)">
+    <rect width="300" height="220" fill="#1f5aa6"/>
+    <text x="20" y="40" font-size="19" fill="#fff" font-weight="bold">Windows의 PC 보호</text>
+    <text x="20" y="80" font-size="12" fill="#dce8f7">앱: 설치하기.bat</text>
+    <text x="20" y="100" font-size="12" fill="#dce8f7">게시자: 알 수 없는 게시자</text>
+    <rect x="70" y="168" width="96" height="36" fill="#fff" stroke="#ffeb3b" stroke-width="4"/>
+    <text x="118" y="192" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">실행</text>
+    <rect x="176" y="170" width="104" height="32" fill="#fff"/>
+    <text x="228" y="191" font-size="13" text-anchor="middle" fill="#222">실행 안 함</text>
+  </g>
+  <text x="396" y="268" font-size="15" fill="#e53935" font-weight="bold">② 새로 생긴 "실행" 버튼 클릭</text>
+</svg>
