@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(git push:*)",
+      "Bash(shutdown:*)",
+      "Bash(format:*)",
+      "Read(./.env)"
+    ]
+  }
+}

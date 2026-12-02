@@ -1,0 +1,3 @@
+# Keep Windows scripts byte-for-byte (CRLF, UTF-8 BOM) so they run on Windows.
+*.bat -text
+*.ps1 -text
