@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="720" height="320" fill="#f4f6f8"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#555"/></marker></defs>
+
+  <!-- start menu search -->
+  <g transform="translate(24,20)">
+    <rect width="300" height="220" rx="8" fill="#fff" stroke="#c8ccd0"/>
+    <rect x="16" y="16" width="268" height="34" rx="17" fill="#f3f3f3" stroke="#0067c0" stroke-width="2"/>
+    <text x="34" y="38" font-size="14" fill="#222">powershell</text>
+    <text x="16" y="78" font-size="12" fill="#777">가장 일치하는 항목</text>
+    <rect x="10" y="88" width="280" height="58" rx="6" fill="#e3f0ff" stroke="#e53935" stroke-width="3"/>
+    <rect x="22" y="100" width="34" height="34" rx="5" fill="#012456"/>
+    <text x="39" y="123" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">&gt;_</text>
+    <text x="68" y="114" font-size="14" fill="#222" font-weight="bold">Windows PowerShell</text>
+    <text x="68" y="134" font-size="12" fill="#666">앱</text>
+  </g>
+  <text x="24" y="268" font-size="15" fill="#e53935" font-weight="bold">① 왼쪽 아래 시작 버튼을 누르고</text>
+  <text x="24" y="290" font-size="15" fill="#e53935" font-weight="bold">   powershell 입력 → 엔터</text>
+
+  <path d="M334 130 L368 130" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+
+  <!-- powershell window -->
+  <g transform="translate(378,20)">
+    <rect width="318" height="220" rx="6" fill="#012456" stroke="#444"/>
+    <rect width="318" height="28" rx="6" fill="#2b2b2b"/>
+    <text x="14" y="19" font-size="12" fill="#ccc">Windows PowerShell</text>
+    <text x="14" y="58" font-size="12" fill="#fff">PS C:\Users\...&gt;</text>
+    <rect x="8" y="70" width="302" height="56" rx="4" fill="none" stroke="#e53935" stroke-width="3"/>
+    <text x="16" y="92" font-size="11" fill="#ffeb3b">irm https://raw.githubusercontent.com/</text>
+    <text x="16" y="112" font-size="11" fill="#ffeb3b">werkk81/claude-easy-setup/.../install.ps1 | iex</text>
+  </g>
+  <text x="378" y="268" font-size="15" fill="#e53935" font-weight="bold">② 받은 명령어를 붙여넣고 엔터</text>
+  <text x="378" y="290" font-size="13" fill="#e53935">(Ctrl+V 또는 마우스 오른쪽 클릭으로 붙여넣기)</text>
+</svg>
