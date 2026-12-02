@@ -16,5 +16,5 @@
   <text x="500" y="136" font-size="16" fill="#e53935" font-weight="bold">초대 메일로 만든 계정으로</text>
   <text x="500" y="162" font-size="16" fill="#e53935" font-weight="bold">로그인하고</text>
   <text x="500" y="188" font-size="16" fill="#e53935" font-weight="bold">"Authorize"(허용) 클릭</text>
-  <text x="500" y="226" font-size="12" fill="#777">(실제 화면 글자는 조금 다를 수 있어요)</text>
+  <text x="500" y="226" font-size="12" fill="#777">(실제 화면 글자는 조금 다를 수 있습니다)</text>
 </svg>

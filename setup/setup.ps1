@@ -17,9 +17,9 @@ function Step($n, $msg) { Write-Host ''; Write-Host "[$n/5] $msg" -ForegroundCol
 function Ok($msg)       { Write-Host "  -> $msg" -ForegroundColor Green }
 function Fail($msg) {
     Write-Host ''
-    Write-Host "문제가 생겼어요: $msg" -ForegroundColor Red
-    Write-Host '이 창을 사진 찍어서 보내 주세요.' -ForegroundColor Yellow
-    Read-Host '엔터를 누르면 창이 닫혀요'
+    Write-Host "문제가 생겼습니다: $msg" -ForegroundColor Red
+    Write-Host '이 창을 사진 찍어서 보내 주십시오.' -ForegroundColor Yellow
+    Read-Host '엔터를 누르면 창이 닫힙니다'
     exit 1
 }
 function Find-GitBash {
@@ -32,7 +32,7 @@ function Find-GitBash {
 
 Clear-Host
 Write-Host '=============================================' -ForegroundColor Magenta
-Write-Host '   Claude 설치를 시작합니다. 창을 닫지 마세요!' -ForegroundColor Magenta
+Write-Host '   Claude 설치를 시작합니다. 창을 닫지 마십시오!' -ForegroundColor Magenta
 Write-Host '=============================================' -ForegroundColor Magenta
 
 try {
@@ -40,16 +40,16 @@ try {
     Get-ChildItem -Path (Split-Path $here -Parent) -Recurse -File | Unblock-File -ErrorAction SilentlyContinue
 
     # 1. Git (Claude Code가 Windows에서 필요로 하는 도구)
-    Step 1 'Git 확인 중 (Claude가 쓰는 도구예요)'
+    Step 1 'Git 확인 중 (Claude가 사용하는 도구입니다)'
     $gitBash = Find-GitBash
     if (-not $gitBash) {
         if (-not (Get-Command winget -ErrorAction SilentlyContinue)) {
-            Fail 'Git을 자동으로 설치할 수 없어요. https://git-scm.com 에서 Git을 설치한 뒤 다시 실행해 주세요.'
+            Fail 'Git을 자동으로 설치할 수 없습니다. https://git-scm.com 에서 Git을 설치한 뒤 다시 실행해 주십시오.'
         }
-        Write-Host '  Git 설치 중... 몇 분 걸려요. "예/허용"을 묻는 창이 뜨면 "예"를 눌러 주세요.'
+        Write-Host '  Git 설치 중... 몇 분 걸립니다. "예/허용"을 묻는 창이 뜨면 "예"를 눌러 주십시오.'
         winget install --id Git.Git -e --source winget --silent --accept-package-agreements --accept-source-agreements | Out-Host
         $gitBash = Find-GitBash
-        if (-not $gitBash) { Fail 'Git 설치에 실패했어요.' }
+        if (-not $gitBash) { Fail 'Git 설치에 실패했습니다.' }
     }
     [Environment]::SetEnvironmentVariable('CLAUDE_CODE_GIT_BASH_PATH', $gitBash, 'User')
     $env:CLAUDE_CODE_GIT_BASH_PATH = $gitBash
@@ -58,10 +58,10 @@ try {
     # 2. Claude Code (공식 설치 스크립트)
     Step 2 'Claude 설치 중'
     if (Test-Path $claudeExe) {
-        Ok '이미 설치되어 있어요'
+        Ok '이미 설치되어 있습니다'
     } else {
         powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://claude.ai/install.ps1 | iex" | Out-Host
-        if (-not (Test-Path $claudeExe)) { Fail 'Claude 설치에 실패했어요.' }
+        if (-not (Test-Path $claudeExe)) { Fail 'Claude 설치에 실패했습니다.' }
         Ok 'Claude 설치 완료'
     }
     $userPath = [Environment]::GetEnvironmentVariable('Path', 'User')
@@ -111,15 +111,15 @@ catch {
 
 Write-Host ''
 Write-Host '=============================================' -ForegroundColor Green
-Write-Host '   설치가 끝났어요!' -ForegroundColor Green
+Write-Host '   설치가 끝났습니다!' -ForegroundColor Green
 Write-Host '=============================================' -ForegroundColor Green
 Write-Host ''
-Write-Host '앞으로는 바탕화면의 "Claude 시작" 아이콘을 더블클릭하면 돼요.'
+Write-Host '앞으로는 바탕화면의 "Claude 시작" 아이콘을 더블클릭하면 됩니다.'
 Write-Host ''
-Write-Host '처음 한 번만 로그인이 필요해요:'
-Write-Host '  1) 검은 창에서 질문이 나오면 엔터를 눌러 진행하세요.'
-Write-Host '  2) 브라우저가 열리면, 초대 메일로 만든 계정으로 로그인하세요.'
-Write-Host '  3) "Authorize(허용)" 버튼을 누르고 검은 창으로 돌아오세요.'
+Write-Host '처음 한 번만 로그인이 필요합니다:'
+Write-Host '  1) 검은 창에서 질문이 나오면 엔터를 눌러 진행하십시오.'
+Write-Host '  2) 브라우저가 열리면, 초대 메일로 만든 계정으로 로그인하십시오.'
+Write-Host '  3) "Authorize(허용)" 버튼을 누르고 검은 창으로 돌아오십시오.'
 Write-Host ''
-Read-Host '엔터를 누르면 지금 바로 Claude를 시작해요'
+Read-Host '엔터를 누르면 지금 바로 Claude를 시작합니다'
 Start-Process -FilePath (Join-Path $work 'start-claude.bat') -WorkingDirectory $work

@@ -9,12 +9,12 @@
     <text x="56" y="120" fill="#4fc3f7">[2/5] Claude 설치 중</text>
     <text x="56" y="140" fill="#81c784">  -&gt; Claude 설치 완료</text>
     <text x="56" y="164" fill="#aaa">   ...</text>
-    <text x="56" y="200" fill="#81c784" font-size="17" font-weight="bold">설치가 끝났어요!</text>
-    <text x="56" y="232" fill="#ddd">엔터를 누르면 지금 바로 Claude를 시작해요</text>
+    <text x="56" y="200" fill="#81c784" font-size="17" font-weight="bold">설치가 끝났습니다!</text>
+    <text x="56" y="232" fill="#ddd">엔터를 누르면 지금 바로 Claude를 시작합니다</text>
   </g>
-  <rect x="48" y="180" width="200" height="30" fill="none" stroke="#e53935" stroke-width="3"/>
+  <rect x="48" y="180" width="236" height="30" fill="none" stroke="#e53935" stroke-width="3"/>
   <text x="520" y="130" font-size="16" fill="#e53935" font-weight="bold">검은 창이 뜨면</text>
   <text x="520" y="155" font-size="16" fill="#e53935" font-weight="bold">절대 닫지 말고</text>
   <text x="520" y="180" font-size="16" fill="#e53935" font-weight="bold">이 글자가 나올 때까지</text>
-  <text x="520" y="205" font-size="16" fill="#e53935" font-weight="bold">기다리세요 (5분 정도)</text>
+  <text x="520" y="205" font-size="16" fill="#e53935" font-weight="bold">기다리십시오 (5분 정도)</text>
 </svg>
